@@ -15,7 +15,7 @@
   "author": "avernikoz@gmail.com",
   "license": "ISC",
   "dependencies": {
-    "@mysten/sui": "2.26.0"
+    "@mysten/sui": "2.38.0"
   },
   "devDependencies": {
     "@mysten/prettier-plugin-move": "0.4.0",
